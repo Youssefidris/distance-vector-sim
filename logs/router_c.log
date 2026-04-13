@@ -1,0 +1,611 @@
+[21:13:02] Router C started on port 5003
+[21:13:02] Initial routing table: {'C': 0, 'A': 1, 'B': 1, 'D': 1}
+[21:13:02] Router C starting up...
+[21:13:02] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:13:02] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:13:02] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:13:04] Round 1 � table updated
+[21:13:04] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:13:04] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:13:04] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:13:06] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:13:06] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:13:06] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:17:56] Router C started on port 5003
+[21:17:56] Initial routing table: {'C': 0, 'A': 1, 'B': 1, 'D': 1}
+[21:17:56] Router C starting up...
+[21:17:56] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:17:58] Round 1 — table updated
+[21:17:58] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:18:00] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:18:00] ✅ Network converged at round 2
+[21:18:02] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:18:02] ✅ Network converged at round 3
+[21:18:04] ✅ Network converged at round 4
+[21:18:06] ✅ Network converged at round 5
+[21:18:08] ✅ Network converged at round 6
+[21:18:10] ✅ Network converged at round 7
+[21:18:12] ✅ Network converged at round 8
+[21:18:14] ✅ Network converged at round 9
+[21:18:16] ✅ Network converged at round 10
+[21:18:18] ✅ Network converged at round 11
+[21:18:20] ✅ Network converged at round 12
+[21:18:22] ✅ Network converged at round 13
+[21:18:24] ✅ Network converged at round 14
+[21:18:26] ✅ Network converged at round 15
+[21:18:28] ✅ Network converged at round 16
+[21:18:30] ✅ Network converged at round 17
+[21:18:32] ✅ Network converged at round 18
+[21:18:34] ✅ Network converged at round 19
+[21:18:36] ✅ Network converged at round 20
+[21:18:38] ✅ Network converged at round 21
+[21:18:40] ✅ Network converged at round 22
+[21:18:42] ✅ Network converged at round 23
+[21:18:44] ✅ Network converged at round 24
+[21:18:46] ✅ Network converged at round 25
+[21:18:48] ✅ Network converged at round 26
+[21:18:50] ✅ Network converged at round 27
+[21:18:52] ✅ Network converged at round 28
+[21:18:54] ✅ Network converged at round 29
+[21:18:56] ✅ Network converged at round 30
+[21:18:58] ✅ Network converged at round 31
+[21:19:00] ✅ Network converged at round 32
+[21:19:02] ✅ Network converged at round 33
+[21:19:04] ✅ Network converged at round 34
+[21:19:06] ✅ Network converged at round 35
+[21:19:09] ✅ Network converged at round 36
+[21:19:11] ✅ Network converged at round 37
+[21:19:13] ✅ Network converged at round 38
+[21:19:15] ✅ Network converged at round 39
+[21:19:17] ✅ Network converged at round 40
+[21:19:19] ✅ Network converged at round 41
+[21:19:21] ✅ Network converged at round 42
+[21:19:23] ✅ Network converged at round 43
+[21:19:25] ✅ Network converged at round 44
+[21:19:27] ✅ Network converged at round 45
+[21:19:29] ✅ Network converged at round 46
+[21:19:31] ✅ Network converged at round 47
+[21:19:33] ✅ Network converged at round 48
+[21:19:35] ✅ Network converged at round 49
+[21:19:37] ✅ Network converged at round 50
+[21:19:39] ✅ Network converged at round 51
+[21:19:41] ✅ Network converged at round 52
+[21:19:43] ✅ Network converged at round 53
+[21:19:45] ✅ Network converged at round 54
+[21:19:47] ✅ Network converged at round 55
+[21:19:49] ✅ Network converged at round 56
+[21:19:51] ✅ Network converged at round 57
+[21:19:53] ✅ Network converged at round 58
+[21:19:55] ✅ Network converged at round 59
+[21:19:57] ✅ Network converged at round 60
+[21:19:59] ✅ Network converged at round 61
+[21:20:01] ✅ Network converged at round 62
+[21:20:03] ✅ Network converged at round 63
+[21:20:05] ✅ Network converged at round 64
+[21:20:07] ✅ Network converged at round 65
+[21:20:09] ✅ Network converged at round 66
+[21:20:11] ✅ Network converged at round 67
+[21:20:13] ✅ Network converged at round 68
+[21:20:15] ✅ Network converged at round 69
+[21:20:17] ✅ Network converged at round 70
+[21:20:19] ✅ Network converged at round 71
+[21:20:21] ✅ Network converged at round 72
+[21:20:23] ✅ Network converged at round 73
+[21:20:25] ✅ Network converged at round 74
+[21:20:27] ✅ Network converged at round 75
+[21:20:29] ✅ Network converged at round 76
+[21:20:31] ✅ Network converged at round 77
+[21:20:33] ✅ Network converged at round 78
+[21:20:35] ✅ Network converged at round 79
+[21:20:37] ✅ Network converged at round 80
+[21:20:39] ✅ Network converged at round 81
+[21:20:41] ✅ Network converged at round 82
+[21:20:43] ✅ Network converged at round 83
+[21:20:45] ✅ Network converged at round 84
+[21:20:47] ✅ Network converged at round 85
+[21:20:49] ✅ Network converged at round 86
+[21:20:51] ✅ Network converged at round 87
+[21:20:53] ✅ Network converged at round 88
+[21:20:55] ✅ Network converged at round 89
+[21:20:58] ✅ Network converged at round 90
+[21:21:00] ✅ Network converged at round 91
+[21:21:02] ✅ Network converged at round 92
+[21:21:04] ✅ Network converged at round 93
+[21:21:06] ✅ Network converged at round 94
+[21:21:08] ✅ Network converged at round 95
+[21:21:10] ✅ Network converged at round 96
+[21:21:12] ✅ Network converged at round 97
+[21:21:14] ✅ Network converged at round 98
+[21:21:16] ✅ Network converged at round 99
+[21:21:18] ✅ Network converged at round 100
+[21:21:20] ✅ Network converged at round 101
+[21:21:22] ✅ Network converged at round 102
+[21:21:24] ✅ Network converged at round 103
+[21:21:26] ✅ Network converged at round 104
+[21:21:28] ✅ Network converged at round 105
+[21:21:30] ✅ Network converged at round 106
+[21:21:32] ✅ Network converged at round 107
+[21:21:34] ✅ Network converged at round 108
+[21:21:36] ✅ Network converged at round 109
+[21:21:38] ✅ Network converged at round 110
+[21:21:40] ✅ Network converged at round 111
+[21:21:42] ✅ Network converged at round 112
+[21:21:44] ✅ Network converged at round 113
+[21:21:46] ✅ Network converged at round 114
+[21:21:48] ✅ Network converged at round 115
+[21:21:50] ✅ Network converged at round 116
+[21:21:52] ✅ Network converged at round 117
+[21:21:54] ✅ Network converged at round 118
+[21:21:56] ✅ Network converged at round 119
+[21:21:58] ✅ Network converged at round 120
+[21:22:00] ✅ Network converged at round 121
+[21:22:02] ✅ Network converged at round 122
+[21:22:04] ✅ Network converged at round 123
+[21:22:06] ✅ Network converged at round 124
+[21:22:08] ✅ Network converged at round 125
+[21:22:10] ✅ Network converged at round 126
+[21:22:12] ✅ Network converged at round 127
+[21:22:14] ✅ Network converged at round 128
+[21:22:16] ✅ Network converged at round 129
+[21:22:18] ✅ Network converged at round 130
+[21:22:20] ✅ Network converged at round 131
+[21:22:22] ✅ Network converged at round 132
+[21:22:24] ✅ Network converged at round 133
+[21:22:26] ✅ Network converged at round 134
+[21:22:28] ✅ Network converged at round 135
+[21:22:30] ✅ Network converged at round 136
+[21:22:32] ✅ Network converged at round 137
+[21:22:34] ✅ Network converged at round 138
+[21:22:36] ✅ Network converged at round 139
+[21:22:38] ✅ Network converged at round 140
+[21:22:40] ✅ Network converged at round 141
+[21:22:42] ✅ Network converged at round 142
+[21:22:44] ✅ Network converged at round 143
+[21:22:47] ✅ Network converged at round 144
+[21:22:49] ✅ Network converged at round 145
+[21:22:51] ✅ Network converged at round 146
+[21:22:53] ✅ Network converged at round 147
+[21:22:55] ✅ Network converged at round 148
+[21:22:57] ✅ Network converged at round 149
+[21:22:59] ✅ Network converged at round 150
+[21:23:01] ✅ Network converged at round 151
+[21:23:03] ✅ Network converged at round 152
+[21:23:05] ✅ Network converged at round 153
+[21:23:07] ✅ Network converged at round 154
+[21:23:09] ✅ Network converged at round 155
+[21:23:11] ✅ Network converged at round 156
+[21:23:13] ✅ Network converged at round 157
+[21:23:15] ✅ Network converged at round 158
+[21:23:17] ✅ Network converged at round 159
+[21:23:19] ✅ Network converged at round 160
+[21:23:21] ✅ Network converged at round 161
+[21:23:23] ✅ Network converged at round 162
+[21:23:25] ✅ Network converged at round 163
+[21:23:27] ✅ Network converged at round 164
+[21:23:29] ✅ Network converged at round 165
+[21:23:31] ✅ Network converged at round 166
+[21:23:33] ✅ Network converged at round 167
+[21:23:35] ✅ Network converged at round 168
+[21:23:37] ✅ Network converged at round 169
+[21:23:39] ✅ Network converged at round 170
+[21:23:41] ✅ Network converged at round 171
+[21:23:43] ✅ Network converged at round 172
+[21:23:45] ✅ Network converged at round 173
+[21:23:47] ✅ Network converged at round 174
+[21:23:49] ✅ Network converged at round 175
+[21:23:51] ✅ Network converged at round 176
+[21:23:53] ✅ Network converged at round 177
+[21:23:55] ✅ Network converged at round 178
+[21:23:57] ✅ Network converged at round 179
+[21:23:59] ✅ Network converged at round 180
+[21:24:01] ✅ Network converged at round 181
+[21:24:03] ✅ Network converged at round 182
+[21:24:05] ✅ Network converged at round 183
+[21:24:07] ✅ Network converged at round 184
+[21:24:09] ✅ Network converged at round 185
+[21:24:11] ✅ Network converged at round 186
+[21:24:13] ✅ Network converged at round 187
+[21:24:15] ✅ Network converged at round 188
+[21:24:17] ✅ Network converged at round 189
+[21:24:19] ✅ Network converged at round 190
+[21:24:21] ✅ Network converged at round 191
+[21:24:23] ✅ Network converged at round 192
+[21:24:25] ✅ Network converged at round 193
+[21:24:27] ✅ Network converged at round 194
+[21:24:29] ✅ Network converged at round 195
+[21:24:31] ✅ Network converged at round 196
+[21:24:33] ✅ Network converged at round 197
+[21:24:35] ✅ Network converged at round 198
+[21:24:38] ✅ Network converged at round 199
+[21:24:40] ✅ Network converged at round 200
+[21:24:42] ✅ Network converged at round 201
+[21:24:44] ✅ Network converged at round 202
+[21:24:46] ✅ Network converged at round 203
+[21:24:48] ✅ Network converged at round 204
+[21:24:50] ✅ Network converged at round 205
+[21:24:52] ✅ Network converged at round 206
+[21:24:54] ✅ Network converged at round 207
+[21:24:56] ✅ Network converged at round 208
+[21:24:58] ✅ Network converged at round 209
+[21:25:00] ✅ Network converged at round 210
+[21:25:02] ✅ Network converged at round 211
+[21:25:04] ✅ Network converged at round 212
+[21:25:06] ✅ Network converged at round 213
+[21:25:08] ✅ Network converged at round 214
+[21:25:10] ✅ Network converged at round 215
+[21:25:12] ✅ Network converged at round 216
+[21:25:14] ✅ Network converged at round 217
+[21:25:16] ✅ Network converged at round 218
+[21:25:18] ✅ Network converged at round 219
+[21:25:20] ✅ Network converged at round 220
+[21:25:22] ✅ Network converged at round 221
+[21:25:24] ✅ Network converged at round 222
+[21:25:26] ✅ Network converged at round 223
+[21:25:28] ✅ Network converged at round 224
+[21:25:30] ✅ Network converged at round 225
+[21:25:32] ✅ Network converged at round 226
+[21:25:34] ✅ Network converged at round 227
+[21:25:36] ✅ Network converged at round 228
+[21:25:38] ✅ Network converged at round 229
+[21:25:40] ✅ Network converged at round 230
+[21:25:42] ✅ Network converged at round 231
+[21:25:44] ✅ Network converged at round 232
+[21:25:46] ✅ Network converged at round 233
+[21:25:48] ✅ Network converged at round 234
+[21:25:50] ✅ Network converged at round 235
+[21:25:52] ✅ Network converged at round 236
+[21:25:54] ✅ Network converged at round 237
+[21:25:56] ✅ Network converged at round 238
+[21:25:58] ✅ Network converged at round 239
+[21:26:00] ✅ Network converged at round 240
+[21:26:02] ✅ Network converged at round 241
+[21:26:04] ✅ Network converged at round 242
+[21:26:06] ✅ Network converged at round 243
+[21:26:08] ✅ Network converged at round 244
+[21:26:10] ✅ Network converged at round 245
+[21:26:12] ✅ Network converged at round 246
+[21:26:14] ✅ Network converged at round 247
+[21:26:16] ✅ Network converged at round 248
+[21:26:18] ✅ Network converged at round 249
+[21:26:20] ✅ Network converged at round 250
+[21:26:22] ✅ Network converged at round 251
+[21:31:17] Router C started on port 5003
+[21:31:17] Initial routing table: {'C': 0, 'A': 1, 'B': 1, 'D': 1}
+[21:31:17] Router C starting up...
+[21:31:19] Round 1 — table updated
+[21:31:22] ✅ Network converged at round 2
+[21:31:24] ✅ Network converged at round 3
+[21:31:26] ✅ Network converged at round 4
+[21:31:28] ✅ Network converged at round 5
+[21:31:30] ✅ Network converged at round 6
+[21:31:32] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:31:32] ✅ Network converged at round 7
+[21:31:34] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:31:34] ✅ Network converged at round 8
+[21:31:36] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:31:36] ✅ Network converged at round 9
+[21:31:38] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:31:38] ✅ Network converged at round 10
+[21:31:40] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:31:40] ✅ Network converged at round 11
+[21:31:42] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:31:42] ✅ Network converged at round 12
+[21:31:44] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:31:44] ✅ Network converged at round 13
+[21:31:46] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:31:46] ✅ Network converged at round 14
+[21:31:48] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:31:48] ✅ Network converged at round 15
+[21:31:50] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:31:50] ✅ Network converged at round 16
+[21:31:52] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:31:52] ✅ Network converged at round 17
+[21:31:54] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:31:54] ✅ Network converged at round 18
+[21:31:56] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:31:56] ✅ Network converged at round 19
+[21:31:58] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:31:58] ✅ Network converged at round 20
+[21:32:00] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:00] ✅ Network converged at round 21
+[21:32:02] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:02] ✅ Network converged at round 22
+[21:32:04] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:04] ✅ Network converged at round 23
+[21:32:06] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:06] ✅ Network converged at round 24
+[21:32:08] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:08] ✅ Network converged at round 25
+[21:32:10] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:10] ✅ Network converged at round 26
+[21:32:12] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:12] ✅ Network converged at round 27
+[21:32:14] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:14] ✅ Network converged at round 28
+[21:32:16] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:16] ✅ Network converged at round 29
+[21:32:18] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:18] ✅ Network converged at round 30
+[21:32:20] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:20] ✅ Network converged at round 31
+[21:32:22] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:22] ✅ Network converged at round 32
+[21:32:24] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:24] ✅ Network converged at round 33
+[21:32:26] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:26] ✅ Network converged at round 34
+[21:32:28] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:28] ✅ Network converged at round 35
+[21:32:30] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:30] ✅ Network converged at round 36
+[21:32:32] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:32] ✅ Network converged at round 37
+[21:32:34] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:34] ✅ Network converged at round 38
+[21:32:36] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:36] ✅ Network converged at round 39
+[21:32:38] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:38] ✅ Network converged at round 40
+[21:32:40] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:40] ✅ Network converged at round 41
+[21:32:42] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:42] ✅ Network converged at round 42
+[21:32:44] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:44] ✅ Network converged at round 43
+[21:32:46] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:46] ✅ Network converged at round 44
+[21:32:48] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:48] ✅ Network converged at round 45
+[21:32:50] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:50] ✅ Network converged at round 46
+[21:32:52] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:52] ✅ Network converged at round 47
+[21:32:54] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:54] ✅ Network converged at round 48
+[21:32:56] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:56] ✅ Network converged at round 49
+[21:32:58] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:32:59] ✅ Network converged at round 50
+[21:33:00] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:01] ✅ Network converged at round 51
+[21:33:02] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:03] ✅ Network converged at round 52
+[21:33:04] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:05] ✅ Network converged at round 53
+[21:33:06] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:07] ✅ Network converged at round 54
+[21:33:08] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:09] ✅ Network converged at round 55
+[21:33:10] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:11] ✅ Network converged at round 56
+[21:33:12] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:13] ✅ Network converged at round 57
+[21:33:14] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:15] ✅ Network converged at round 58
+[21:33:16] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:17] ✅ Network converged at round 59
+[21:33:18] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:19] ✅ Network converged at round 60
+[21:33:20] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:21] ✅ Network converged at round 61
+[21:33:22] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:23] ✅ Network converged at round 62
+[21:33:24] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:25] ✅ Network converged at round 63
+[21:33:26] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:27] ✅ Network converged at round 64
+[21:33:28] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:29] ✅ Network converged at round 65
+[21:33:30] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:31] ✅ Network converged at round 66
+[21:33:32] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:33] ✅ Network converged at round 67
+[21:33:34] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:35] ✅ Network converged at round 68
+[21:33:36] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:37] ✅ Network converged at round 69
+[21:33:38] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:39] ✅ Network converged at round 70
+[21:33:40] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:41] ✅ Network converged at round 71
+[21:33:42] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:43] ✅ Network converged at round 72
+[21:33:44] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:45] ✅ Network converged at round 73
+[21:33:46] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:47] ✅ Network converged at round 74
+[21:33:48] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:49] ✅ Network converged at round 75
+[21:33:50] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:51] ✅ Network converged at round 76
+[21:33:52] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:53] ✅ Network converged at round 77
+[21:33:54] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:55] ✅ Network converged at round 78
+[21:33:56] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:57] ✅ Network converged at round 79
+[21:33:58] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:33:59] ✅ Network converged at round 80
+[21:34:00] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:01] ✅ Network converged at round 81
+[21:34:02] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:03] ✅ Network converged at round 82
+[21:34:04] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:05] ✅ Network converged at round 83
+[21:34:06] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:07] ✅ Network converged at round 84
+[21:34:08] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:09] ✅ Network converged at round 85
+[21:34:10] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:11] ✅ Network converged at round 86
+[21:34:12] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:13] ✅ Network converged at round 87
+[21:34:14] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:15] ✅ Network converged at round 88
+[21:34:16] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:17] ✅ Network converged at round 89
+[21:34:18] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:19] ✅ Network converged at round 90
+[21:34:20] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:21] ✅ Network converged at round 91
+[21:34:22] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:23] ✅ Network converged at round 92
+[21:34:24] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:25] ✅ Network converged at round 93
+[21:34:26] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:27] ✅ Network converged at round 94
+[21:34:28] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:29] ✅ Network converged at round 95
+[21:34:30] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:31] ✅ Network converged at round 96
+[21:34:32] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:33] ⚠️  Neighbour B timed out — marking DEAD
+[21:34:33] Round 97 — table updated
+[21:34:34] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:35] ✅ Network converged at round 98
+[21:34:36] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:37] ✅ Network converged at round 99
+[21:34:38] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:39] ✅ Network converged at round 100
+[21:34:40] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:42] ✅ Network converged at round 101
+[21:34:42] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:44] ✅ Network converged at round 102
+[21:34:44] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:46] ✅ Network converged at round 103
+[21:34:46] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:48] ✅ Network converged at round 104
+[21:34:48] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:50] ✅ Network converged at round 105
+[21:34:50] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:52] ✅ Network converged at round 106
+[21:34:52] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:54] ✅ Network converged at round 107
+[21:34:54] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:56] ✅ Network converged at round 108
+[21:34:56] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:34:58] ✅ Network converged at round 109
+[21:34:58] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:35:00] ✅ Network converged at round 110
+[21:35:00] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:35:02] ✅ Network converged at round 111
+[21:35:02] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:35:04] ✅ Network converged at round 112
+[21:35:04] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:35:06] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:35:06] ✅ Network converged at round 113
+[21:35:08] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:35:08] ✅ Network converged at round 114
+[21:35:08] ✅ Neighbour B has recovered!
+[21:35:08] Updated route to B: 16 → 1 via B
+[21:35:10] Round 115 — table updated
+[21:35:12] ✅ Network converged at round 116
+[21:35:14] ✅ Network converged at round 117
+[21:35:16] ✅ Network converged at round 118
+[21:35:18] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:35:18] ✅ Network converged at round 119
+[21:35:20] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:35:20] ✅ Network converged at round 120
+[21:35:22] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:35:22] ✅ Network converged at round 121
+[21:35:24] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:35:24] ✅ Network converged at round 122
+[21:35:26] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:35:26] ✅ Network converged at round 123
+[21:35:28] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:35:28] ✅ Network converged at round 124
+[21:35:30] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:35:30] ✅ Network converged at round 125
+[21:35:32] Receive error: [WinError 10054] An existing connection was forcibly closed by the remote host
+[21:35:32] ✅ Network converged at round 126
+[21:35:34] ✅ Network converged at round 127
+[21:35:36] ✅ Network converged at round 128
+[21:35:38] ✅ Network converged at round 129
+[21:35:40] ✅ Network converged at round 130
+[21:35:42] ✅ Network converged at round 131
+[21:35:44] ✅ Network converged at round 132
+[21:35:46] ✅ Network converged at round 133
+[21:35:48] ✅ Network converged at round 134
+[21:35:50] ✅ Network converged at round 135
+[21:35:52] ✅ Network converged at round 136
+[21:35:54] ✅ Network converged at round 137
+[21:35:56] ✅ Network converged at round 138
+[21:35:58] ✅ Network converged at round 139
+[21:36:00] ✅ Network converged at round 140
+[21:36:02] ✅ Network converged at round 141
+[21:36:04] ✅ Network converged at round 142
+[21:36:06] ✅ Network converged at round 143
+[21:36:08] ✅ Network converged at round 144
+[21:36:10] ✅ Network converged at round 145
+[21:36:12] ✅ Network converged at round 146
+[21:36:14] ✅ Network converged at round 147
+[21:36:16] ✅ Network converged at round 148
+[21:36:19] ✅ Network converged at round 149
+[21:36:21] ✅ Network converged at round 150
+[21:36:23] ✅ Network converged at round 151
+[21:36:25] ✅ Network converged at round 152
+[21:36:27] ✅ Network converged at round 153
+[21:36:29] ✅ Network converged at round 154
+[21:36:31] ✅ Network converged at round 155
+[21:36:33] ✅ Network converged at round 156
+[21:36:35] ✅ Network converged at round 157
+[21:36:37] ✅ Network converged at round 158
+[21:36:39] ✅ Network converged at round 159
+[21:36:41] ✅ Network converged at round 160
+[21:36:43] ✅ Network converged at round 161
+[21:36:45] ✅ Network converged at round 162
+[21:36:47] ✅ Network converged at round 163
+[21:36:49] ✅ Network converged at round 164
+[21:36:51] ✅ Network converged at round 165
+[21:36:53] ✅ Network converged at round 166
+[21:36:55] ✅ Network converged at round 167
+[21:36:57] ✅ Network converged at round 168
+[21:36:59] ✅ Network converged at round 169
+[21:37:01] ✅ Network converged at round 170
+[21:37:03] ✅ Network converged at round 171
+[21:37:05] ✅ Network converged at round 172
+[21:37:07] ✅ Network converged at round 173
+[21:37:09] ✅ Network converged at round 174
+[21:37:11] ✅ Network converged at round 175
+[21:37:13] ✅ Network converged at round 176
+[21:37:15] ✅ Network converged at round 177
+[21:37:17] ✅ Network converged at round 178
+[21:37:19] ✅ Network converged at round 179
+[21:37:21] ✅ Network converged at round 180
+[21:37:23] ✅ Network converged at round 181
+[21:37:25] ✅ Network converged at round 182
+[21:37:27] ✅ Network converged at round 183
+[21:37:29] ✅ Network converged at round 184
+[21:37:31] ✅ Network converged at round 185
+[21:37:33] ✅ Network converged at round 186
+[21:37:35] ✅ Network converged at round 187
+[21:37:37] ✅ Network converged at round 188
+[21:37:39] ✅ Network converged at round 189
+[21:37:41] ✅ Network converged at round 190
+[21:37:43] ✅ Network converged at round 191
+[21:37:46] ✅ Network converged at round 192
+[21:37:48] ✅ Network converged at round 193
+[21:37:50] ✅ Network converged at round 194
+[21:37:52] ✅ Network converged at round 195
+[21:37:54] ✅ Network converged at round 196
+[21:37:56] ✅ Network converged at round 197
+[21:37:58] ✅ Network converged at round 198
+[21:38:00] ✅ Network converged at round 199
+[21:38:02] ✅ Network converged at round 200
+[21:38:04] ✅ Network converged at round 201
+[21:38:06] ✅ Network converged at round 202
+[21:38:08] ✅ Network converged at round 203
+[21:38:10] ✅ Network converged at round 204
+[21:38:12] ✅ Network converged at round 205
+[21:38:14] ✅ Network converged at round 206
+[21:38:16] ✅ Network converged at round 207
+[21:38:18] ✅ Network converged at round 208
+[21:38:20] ✅ Network converged at round 209
+[21:38:22] ✅ Network converged at round 210
+[21:38:24] ✅ Network converged at round 211
+[21:38:26] ✅ Network converged at round 212
+[21:38:28] ✅ Network converged at round 213
+[21:38:30] ✅ Network converged at round 214
+[21:38:32] ✅ Network converged at round 215
+[21:38:34] ✅ Network converged at round 216
+[21:38:36] ✅ Network converged at round 217
